@@ -13,7 +13,7 @@ export default function Hero() {
         <img src="/personal-homepage/avatar.png" alt="Shuanglin Li" className={styles.avatar} />
         <h1 className={styles.name}>Shuanglin Li</h1>
         <p className={styles.title}>PhD Student in Electronic Information</p>
-        <p className={styles.subtitle}>Southeast University & Hetao College, Shenzhen</p>
+        <p className={styles.subtitle}>Southeast University & Shenzhen Loop Area Institute (SLAI)</p>
         <p className={styles.subtitle}>Bachelor’s in Automation · Nanjing University of Posts and Telecommunications</p>
         <p className={styles.interests}>Reinforcement Learning · Deep Learning · Artificial Intelligence</p>
 
